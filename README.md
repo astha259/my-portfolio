@@ -94,7 +94,7 @@ A contact form that allows visitors to send their message directly through Whats
 
 Clone the repository:
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/astha259/my-portfolio.git
 
 Navigate to the project directory:
 
