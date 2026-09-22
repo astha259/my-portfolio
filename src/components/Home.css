@@ -1,0 +1,402 @@
+/* =========================
+   HOME SECTION
+========================= */
+
+.home {
+  min-height: 90vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 8%;
+
+  background: #0B070E;
+
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* =========================
+   BACKGROUND GLOW
+========================= */
+
+.home::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  top: -250px;
+  left: -180px;
+
+  background: rgba(125, 38, 233, 0.10);
+
+  border-radius: 50%;
+
+  filter: blur(100px);
+}
+
+
+.home::after {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  right: -220px;
+  bottom: -220px;
+
+  background: rgba(217, 35, 185, 0.08);
+
+  border-radius: 50%;
+
+  filter: blur(100px);
+}
+
+
+/* =========================
+   HOME CONTENT
+========================= */
+
+.home-content {
+  max-width: 850px;
+
+  text-align: center;
+
+  position: relative;
+
+  z-index: 1;
+}
+
+
+/* =========================
+   GREETING
+========================= */
+
+.home-greeting {
+  color: #8A8A93;
+
+  font-size: 18px;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 12px;
+}
+
+
+/* =========================
+   NAME
+========================= */
+
+.home-content h1 {
+  font-size: 64px;
+
+  line-height: 1.1;
+
+  margin-bottom: 18px;
+
+  background: linear-gradient(
+    90deg,
+    #7D26E9,
+    #D923B9
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================
+   ROLE
+========================= */
+
+.home-content h2 {
+  color: #FFFFFF;
+
+  font-size: 30px;
+
+  font-weight: 500;
+
+  margin-bottom: 24px;
+}
+
+
+.home-content h2 span {
+  color: #7D26E9;
+
+  margin: 0 8px;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.home-description {
+  max-width: 690px;
+
+  margin: 0 auto;
+
+  color: #8A8A93;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.home-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 32px;
+}
+
+
+.home-buttons a {
+  min-width: 150px;
+
+  padding: 13px 24px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+  text-align: center;
+
+  transition: 0.3s ease;
+}
+
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+
+.primary-btn {
+  background: linear-gradient(
+    90deg,
+    #7D26E9,
+    #D923B9
+  );
+
+  color: #FFFFFF;
+
+  border: 1px solid transparent;
+}
+
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 28px rgba(125, 38, 233, 0.35),
+    0 10px 28px rgba(217, 35, 185, 0.20);
+}
+
+
+/* =========================
+   SECONDARY BUTTON
+========================= */
+
+.secondary-btn {
+  background: transparent;
+
+  color: #FFFFFF;
+
+  border: 1px solid #29212F;
+}
+
+
+.secondary-btn:hover {
+  transform: translateY(-4px);
+
+  border-color: #7D26E9;
+
+  box-shadow:
+    0 10px 25px rgba(125, 38, 233, 0.18);
+}
+
+
+/* =========================
+   BOTTOM FOCUS LINE
+========================= */
+
+.home-line {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 42px;
+}
+
+
+.home-line span {
+  width: 35px;
+  height: 1px;
+
+  background: #29212F;
+}
+
+
+.home-line p {
+  color: #66636D;
+
+  font-size: 12px;
+
+  letter-spacing: 0.8px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .home {
+    padding: 70px 5%;
+  }
+
+
+  .home-content h1 {
+    font-size: 56px;
+  }
+
+
+  .home-content h2 {
+    font-size: 27px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .home {
+    min-height: 85vh;
+
+    padding: 60px 20px;
+  }
+
+
+  .home-greeting {
+    font-size: 16px;
+  }
+
+
+  .home-content h1 {
+    font-size: 44px;
+
+    margin-bottom: 16px;
+  }
+
+
+  .home-content h2 {
+    font-size: 22px;
+
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+  }
+
+
+  .home-content h2 span {
+    margin: 0 5px;
+  }
+
+
+  .home-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+
+  .home-buttons {
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 28px;
+  }
+
+
+  .home-buttons a {
+    width: 190px;
+  }
+
+
+  .home-line {
+    margin-top: 32px;
+
+    gap: 10px;
+  }
+
+
+  .home-line span {
+    width: 20px;
+  }
+
+
+  .home-line p {
+    font-size: 10px;
+
+    letter-spacing: 0.4px;
+  }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+  .home-content h1 {
+    font-size: 37px;
+  }
+
+
+  .home-content h2 {
+    font-size: 20px;
+  }
+
+
+  .home-description {
+    font-size: 14px;
+  }
+
+
+  .home-line p {
+    font-size: 9px;
+  }
+
+}
