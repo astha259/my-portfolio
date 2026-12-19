@@ -1,3 +1,4 @@
+
 import "./About.css";
 
 import photo1 from "../assets/photo1.jpg";
@@ -10,10 +11,10 @@ function About() {
     <section className="about" id="about">
 
       <div className="about-photo">
-        <img src={photo1} alt="Astha" />
-        <img src={photo2} alt="Astha" />
-        <img src={photo3} alt="Astha" />
-        <img src={photo4} alt="Astha" />
+        <img src={photo1} alt="Astha Bharti" />
+        <img src={photo2} alt="Astha Bharti" />
+        <img src={photo3} alt="Astha Bharti" />
+        <img src={photo4} alt="Astha Bharti" />
       </div>
 
       <div className="about-content">
@@ -28,29 +29,36 @@ function About() {
 
         <p className="about-intro">
           I am Astha Bharti, a B.Tech graduate in Electronics &
-          Communication Engineering with an interest in Web Development,
-          Database Administration, and IT Support.
+          Communication Engineering with a strong interest in
+          Full Stack Web Development.
         </p>
 
         <p className="about-text">
-          I enjoy building responsive and user-friendly web applications
-          using React.js and JavaScript. Along with development, I have
-          hands-on training experience in MySQL database administration,
-          backup and recovery, Linux commands, and basic AWS services.
+          I have knowledge of frontend technologies including
+          HTML, CSS, JavaScript and React.js, along with backend
+          technologies such as Node.js and Express.js. I have
+          worked with MongoDB, MySQL and REST APIs while building
+          practical web development projects.
         </p>
 
         <p className="about-text">
-          I am continuously improving my technical skills through
-          practical projects and learning. I am exploring opportunities
-          where I can grow in Web Development, Database, IT Support,
-          and other technical roles while applying my knowledge of
-          databases, cloud, Linux, and networking.
+          I have also gained training experience in MySQL Database
+          Administration, including database management, backup
+          and recovery. Additionally, I have knowledge of Linux,
+          AWS and computer networking fundamentals.
+        </p>
+
+        <p className="about-text">
+          I enjoy learning new technologies, solving technical
+          problems and turning ideas into functional web applications.
+          I am continuously improving my development skills through
+          hands-on projects and practical learning.
         </p>
 
         <div className="about-focus">
-          <span>Web Development</span>
-          <span>Database Administration</span>
-          <span>IT Support</span>
+          <span>Frontend Development</span>
+          <span>Backend Development</span>
+          <span>Database Management</span>
           <span>Cloud & Linux</span>
         </div>
 

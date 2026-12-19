@@ -1,3 +1,4 @@
+
 import "./Home.css";
 
 function Home() {
@@ -15,13 +16,15 @@ function Home() {
         </h1>
 
         <h2>
-          Web Developer <span>|</span> Database & IT Support
+          Full Stack Web Developer <span>|</span> React.js & Node.js
         </h2>
 
         <p className="home-description">
-          I build responsive and user-friendly web applications
-          using React.js and JavaScript, with knowledge of MySQL,
-          Linux, AWS, Networking and Technical Support.
+          I am an aspiring Full Stack Web Developer with knowledge
+          of React.js, JavaScript, Node.js and Express.js. I enjoy
+          building responsive web applications and working with
+          REST APIs, MongoDB and MySQL. I also have knowledge of
+          Linux, AWS and Networking.
         </p>
 
         <div className="home-buttons">
@@ -38,7 +41,9 @@ function Home() {
 
         <div className="home-line">
           <span></span>
-          <p>Web Development • Database • Cloud • IT Support </p>
+          <p>
+            React.js • Node.js • Express.js • MongoDB • MySQL
+          </p>
           <span></span>
         </div>
 

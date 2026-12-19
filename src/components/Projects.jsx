@@ -1,7 +1,19 @@
+
 import "./Projects.css";
 
 function Projects() {
   const projects = [
+    {
+      title: "Zerodha Clone – Full Stack Web Application",
+      description:
+        "A full-stack trading platform inspired by Zerodha, built using React.js, Node.js, Express.js, and MongoDB. It includes user signup, login, logout, session-based authentication, protected dashboard routes, secure HTTP-only session cookies, and features to view and manage holdings, positions, and orders.",
+      tech:
+        "React.js, JavaScript, Node.js, Express.js, MongoDB, Mongoose, Express-session, Axios, REST API, CSS3, Git & GitHub",
+      github: "https://github.com/astha259/zerodha_clone",
+      live: "https://zerodha-clone-kohl.vercel.app/",
+      dashboard: "https://zerodha-clone-kohl.vercel.app/dashboard",
+    },
+
     {
       title: "ShopEase – E-commerce Website",
       description:
@@ -48,12 +60,12 @@ function Projects() {
         <p>MY WORK</p>
 
         <h2>
-           <span>Projects</span>
+          <span>Projects</span>
         </h2>
 
         <p className="projects-description">
-           Explore the projects I have developed using modern web technologies,
-           APIs, databases, and responsive design.
+          Explore the projects I have developed using modern web technologies,
+          APIs, databases, and responsive design.
         </p>
       </div>
 
@@ -79,13 +91,25 @@ function Projects() {
                 GitHub
               </a>
 
-              <a
-                href={project.live}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Live Demo
-              </a>
+              {project.live && (
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                </a>
+              )}
+
+              {project.dashboard && (
+                <a
+                  href={project.dashboard}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Dashboard
+                </a>
+              )}
             </div>
           </div>
         ))}

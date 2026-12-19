@@ -1,3 +1,4 @@
+
 import "./Skills.css";
 
 import {
@@ -12,13 +13,16 @@ import {
   FaDatabase,
   FaServer,
   FaTools,
+  FaNodeJs,
+  FaLock,
 } from "react-icons/fa";
 
 import {
   SiMongodb,
   SiMysql,
   SiVite,
-  SiGooglecloud,
+  SiExpress,
+  SiAxios,
 } from "react-icons/si";
 
 function Skills() {
@@ -32,6 +36,11 @@ function Skills() {
       name: "JavaScript",
       icon: <FaJsSquare />,
       className: "javascript-icon",
+    },
+    {
+      name: "Node.js",
+      icon: <FaNodeJs />,
+      className: "node-icon",
     },
     {
       name: "MySQL",
@@ -67,11 +76,11 @@ function Skills() {
         </h2>
 
         <p className="skills-description">
-          Technologies and technical skills I have learned and used
-          across web development, databases, cloud, Linux and IT support.
+          Technical skills and technologies I have learned and applied
+          through frontend development, backend development, databases,
+          authentication, cloud computing, Linux and networking.
         </p>
       </div>
-
 
       {/* Core Skills */}
       <div className="core-skills">
@@ -86,27 +95,63 @@ function Skills() {
         ))}
       </div>
 
-
-      {/* Web Development */}
+      {/* Frontend Development */}
       <div className="skill-section">
         <div className="section-heading">
           <FaReact />
-          <h3>Web Development</h3>
+          <h3>Frontend Development</h3>
         </div>
 
         <div className="skill-tags">
           <span><FaHtml5 className="html-icon" /> HTML5</span>
           <span><FaCss3Alt className="css-icon" /> CSS3</span>
-          <span>JavaScript</span>
+          <span>JavaScript (ES6+)</span>
+          <span>JSX</span>
           <span><SiVite className="vite-icon" /> Vite</span>
-          <span>React Router</span>
+          <span>React.js</span>
+          <span>React Router DOM</span>
           <span>Context API</span>
-          <span>REST API</span>
-          <span>Responsive Design</span>
-          <span><FaGitAlt className="git-icon" /> Git & GitHub</span>
+          <span>React Hooks</span>
+          <span>LocalStorage</span>
+          <span>Responsive Web Design</span>
         </div>
       </div>
 
+      {/* Backend Development */}
+      <div className="skill-section">
+        <div className="section-heading">
+          <FaNodeJs />
+          <h3>Backend Development</h3>
+        </div>
+
+        <div className="skill-tags">
+          <span><FaNodeJs /> Node.js</span>
+          <span><SiExpress /> Express.js</span>
+          <span>REST API Development</span>
+          <span><SiAxios /> Axios</span>
+          <span>HTTP Methods</span>
+          <span>JSON</span>
+          <span>CORS</span>
+          <span>Environment Variables (.env)</span>
+        </div>
+      </div>
+
+      {/* Authentication & Security */}
+      <div className="skill-section">
+        <div className="section-heading">
+          <FaLock />
+          <h3>Authentication & Security</h3>
+        </div>
+
+        <div className="skill-tags">
+          <span>Session-based Authentication</span>
+          <span>Express-session</span>
+          <span>Protected Routes</span>
+          <span>HTTP-only Cookies</span>
+          <span>Access Control</span>
+          <span>Authentication Middleware</span>
+        </div>
+      </div>
 
       {/* Database & DBA */}
       <div className="skill-section dba-section">
@@ -116,13 +161,15 @@ function Skills() {
         </div>
 
         <div className="skill-subgroup">
-          <h4>Database</h4>
+          <h4>Database Technologies</h4>
 
           <div className="skill-tags">
             <span>SQL</span>
             <span><SiMysql className="mysql-small" /> MySQL</span>
             <span><SiMongodb className="mongodb-small" /> MongoDB</span>
+            <span>Mongoose</span>
             <span>Database Management</span>
+            <span>CRUD Operations</span>
           </div>
         </div>
 
@@ -134,7 +181,7 @@ function Skills() {
             <span>User Management</span>
             <span>Role Management</span>
             <span>Privileges & Permissions</span>
-            <span>Access Control</span>
+            <span>Database Access Control</span>
             <span>Database Security Basics</span>
           </div>
         </div>
@@ -143,26 +190,22 @@ function Skills() {
           <h4>Backup & Recovery</h4>
 
           <div className="skill-tags">
-            <span>Backup & Recovery</span>
+            <span>Backup & Recovery Basics</span>
             <span>mysqldump</span>
             <span>Database Restore</span>
           </div>
         </div>
 
         <div className="skill-subgroup">
-          <h4>Replication & Performance</h4>
+          <h4>Database Concepts</h4>
 
           <div className="skill-tags">
-            <span>Replication</span>
             <span>ACID Properties</span>
-            <span>Indexing</span>
-            <span>Performance Basics</span>
-            <span>Database Monitoring</span>
-            <span>Troubleshooting</span>
+            <span>Indexing Basics</span>
+            <span>Database Troubleshooting</span>
           </div>
         </div>
       </div>
-
 
       {/* Networking */}
       <div className="skill-section">
@@ -185,7 +228,6 @@ function Skills() {
             </div>
           </div>
 
-
           <div className="network-group">
             <h4>Protocols & Services</h4>
 
@@ -198,7 +240,6 @@ function Skills() {
             </div>
           </div>
 
-
           <div className="network-group">
             <h4>Network Components</h4>
 
@@ -209,7 +250,6 @@ function Skills() {
               <span>Firewall Basics</span>
             </div>
           </div>
-
 
           <div className="network-group">
             <h4>Troubleshooting</h4>
@@ -224,7 +264,6 @@ function Skills() {
 
         </div>
       </div>
-
 
       {/* Cloud & Linux */}
       <div className="skill-section">
@@ -250,7 +289,6 @@ function Skills() {
             </div>
           </div>
 
-
           <div className="cloud-linux-group">
             <h4>
               <FaLinux className="linux-small" />
@@ -272,6 +310,22 @@ function Skills() {
         </div>
       </div>
 
+      {/* Tools & Version Control */}
+      <div className="skill-section">
+        <div className="section-heading">
+          <FaTools />
+          <h3>Tools & Version Control</h3>
+        </div>
+
+        <div className="skill-tags">
+          <span><FaGitAlt className="git-icon" /> Git</span>
+          <span>GitHub</span>
+          <span>VS Code</span>
+          <span>npm</span>
+          <span>Vercel</span>
+          <span>Render</span>
+        </div>
+      </div>
 
       {/* IT Support */}
       <div className="skill-section">
